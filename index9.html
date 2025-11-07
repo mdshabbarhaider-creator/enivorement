@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Page</title>
+
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: cursive;
+    }
+
+    body {
+      background-image: linear-gradient(180deg, rgb(141, 86, 224), rgb(240, 240, 193), rgb(141, 86, 224));
+      height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      color: white;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      backdrop-filter: blur(5px);
+      z-index: 10;
+    }
+
+    /* Left: Logo */
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: rgb(228, 228, 20) ;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    /* Center: Navigation links */
+    .navlinks {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: 1;
+      gap: 30px;
+    }
+
+    .navlinks a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+
+    .nav{
+    width: 50;
+    height: 30;
+    border-radius: 30px;
+}
+
+    /* Right: Buttons */
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+
+    /* Main container */
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    
+
+    /* Left Section (Text) */
+    .left-section {
+      width: 45%;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .left-section h1 {
+      font-size: 45px;
+      color: rgb(90, 3, 120);
+      margin-bottom: 20px;
+    }
+
+    .left-section p {
+      font-size: 18px;
+      color: #333;
+      line-height: 1.6;
+      max-width: 500px;
+    }
+
+    /* Right Section (Image) */
+    .right-section {
+      width: 45%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .right-section img {
+      width: 80%;
+      max-width: 500px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+      }
+
+      .left-section,
+      .right-section {
+        width: 100%;
+        align-items: center;
+      }
+
+      .left-section h1 {
+        font-size: 36px;
+      }
+
+      .right-section img {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="logo">Logo</a>
+
+    <ul class="navlinks">
+      <li><a href="index5.html">Home</a></li>
+      <li><a href="index4.html">Contact</a></li>
+      <li><a href="index6.html">About Us</a></li>
+      <li><a href="index7.html">Services</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+      <button>Sign In</button>
+      <button>Login</button>
+    
+       
+    </div>
+  </nav>
+
+
+  <div class="container">
+  
+    <div class="left-section">
+      <h1>Get in Touch</h1>
+      <p>
+        Have any questions or need assistance? We’re here to help!  
+        Reach out to us anytime, and our friendly team will respond promptly.  
+        We value your feedback and look forward to connecting with you.
+      </p>
+    </div>
+
+   
+    <div class="right-section">
+      <img src="https://img.freepik.com/free-vector/house-mountain-landscape-hand-drawn-sketch-vector-illustration_460848-14139.jpg?w=1480" 
+           alt="Contact Illustration">
+    </div>
+  </div>
+</body>
+</html>
+

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Page</title>
+
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: cursive;
+    }
+
+    body {
+      background-image: linear-gradient(180deg, rgb(141, 86, 224), rgb(240, 240, 193), rgb(141, 86, 224));
+      height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      color: white;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      backdrop-filter: blur(5px);
+      z-index: 10;
+    }
+
+    /* Left: Logo */
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: rgb(228, 228, 20) ;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    /* Center: Navigation links */
+    .navlinks {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: 1;
+      gap: 30px;
+    }
+
+    .navlinks a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+
+    .nav{
+    width: 50;
+    height: 30;
+    border-radius: 30px;
+}
+
+    /* Right: Buttons */
+    .nav-buttons {
+      display: flex;
+      gap: 30px;
+    }
+
+
+    /* Main container */
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    
+
+    /* Left Section (Text) */
+    .left-section {
+      width: 45%;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .left-section h1 {
+      font-size: 45px;
+      color: rgb(90, 3, 120);
+      margin-bottom: 20px;
+    }
+
+    .left-section p {
+      font-size: 18px;
+      color: #333;
+      line-height: 1.6;
+      max-width: 500px;
+    }
+
+    /* Right Section (Image) */
+    .right-section {
+      width: 45%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .right-section img {
+      width: 80%;
+      max-width: 500px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+      }
+
+      .left-section,
+      .right-section {
+        width: 100%;
+        align-items: center;
+      }
+
+      .left-section h1 {
+        font-size: 36px;
+      }
+
+      .right-section img {
+        width: 90%;
+      }
+    }
+    bout-container {
+      display: flex;
+      flex-wrap: wrap;
+      width: 90%;
+      max-width: 1100px;
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .about-left, .about-right {
+      flex: 1;
+      min-width: 300px;
+      padding: 40px;
+    }
+
+    .about-left {
+      background-color: #ffffff;
+    }
+
+    .about-left h2 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .about-left p {
+      font-size: 1.1rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .about-right {
+      background-color: #f3f3f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .about-right img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+      }
+
+      .about-left, .about-right {
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      .about-right img {
+        max-width: 250px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="logo">Logo</a>
+
+    <ul class="navlinks">
+      <li><a href="index5.html">Home</a></li>
+      <li><a href="index4.html">Contact</a></li>
+      <li><a href="#About US">About Us</a></li>
+      <li><a href="index7.html">Services</a></li>
+    </ul>
+
+ <div class="nav-buttons">
+        <li><a href="index10.html">Sign IN</a></li>
+        <li><a href="index11.html">Login</a></li>
+ </div>
+  </nav>
+
+
+  <div class="container">
+  
+    <div class="left-section">
+      <h1>ENVIROMENT</h1>
+      <p>
+    🌍 What Is the Environment?
+
+The environment is everything that surrounds us — both natural and human-made. It includes:
+<br>
+
+Natural components: air, water, soil, plants, animals, and all living 
+
+Human-made components: buildings, roads, industries, and other infrastructure created by people.
+
+In short, it’s the sum of all external factors that influence life on Earth. <br>
+
+🪴 Types of Environment <br>
+
+Natural Environment <br>
+
+Exists without human influence.
+
+Examples: forests, rivers, oceans, mountains, air, and wildlife. <br>
+
+Human (Built) Environment <br>
+
+Created or modified by humans for living and working.
+
+Examples: cities, houses, transportation systems, and farms. <br>
+
+Social and Cultural Environment <br>
+
+Refers to human relationships, traditions, and values.
+
+Examples: languages, education, laws, religion, and customs. <br>
+      </p>
+    </div>
+
+   
+    <div class="right-section">
+      <img src="https://img.freepik.com/free-vector/hand-drawn-world-environment-day-save-planet-illustration_52683-61570.jpg?t=st=1762411729~exp=1762415329~hmac=f26ef94aa2affcdeff24d7db9a5db356fe62b58f437ce1c0456e7dd643cefc44&w=1480" 
+           alt="Contact Illustration">
+    </div>
+  </div>
+<section class="about-container">
+    <div class="about-left">
+      <h2>About Me</h2>
+      <p>
+        Hello! I’m <strong>[Your Name]</strong>, a passionate web developer and designer with a love for crafting beautiful, functional, and user-friendly websites. 
+        My journey in web development started with curiosity and has grown into a lifelong passion. 
+        I enjoy turning ideas into reality through clean code and creative design.
+      </p>
+      <p>
+        When I’m not coding, you’ll find me exploring new technologies, designing UI concepts, or learning something new every day. 
+        I believe in the power of the web to connect people and create meaningful experiences across the world.
+      </p>
+    </div>
+
+    <div class="about-right">
+    <img src="" 
+           alt="Contact Illustration">
+    </div>
+  </section>
+</body>
+</html>
+
+
+
+
+
+
+
